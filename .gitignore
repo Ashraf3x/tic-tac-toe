@@ -50,9 +50,5 @@ obj/
 *.exe
 *.dll
 *.pdb
-*.csproj
 *.csproj.user
 *.resx
-Form1.cs
-Form1.Designer.cs
-Program.cs
