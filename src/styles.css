@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-dark: #0d0d1a;
+  --text-light: #e0e0f0;
+
+  --purple: #7c3aed;
+  --purple-dim: #4f46e5;
+
+  --blue: #63b3ed;
+  --orange: #fc814a;
+  --violet: #a78bfa;
+
+  --white-faint: rgba(255, 255, 255, 0.05);
+  --white-border: rgba(255, 255, 255, 0.1);
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  min-height: 100vh;
+  background: var(--bg-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-light);
+}
